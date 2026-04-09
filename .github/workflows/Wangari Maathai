@@ -1,0 +1,90 @@
+<div id="hero-cols">
+  <table cellpadding="0" cellspacing="0" border="0">
+    <tr>
+
+      <!-- LEFT COLUMN: portrait -->
+      <td class="col-side">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Wangari_Maathai_2004_crop.jpg/400px-Wangari_Maathai_2004_crop.jpg"
+          alt="Professor Wangari Maathai, Nobel Peace Laureate 2004"
+          class="col-img"
+          width="220"
+        >
+        <p class="img-caption">Prof. Wangari Maathai<br>Nobel Peace Laureate, 2004<br><span class="italic">Photo: Wikimedia Commons</span></p>
+
+        <div class="pull-quote">
+          &ldquo;Until you dig a hole, you plant a tree, you water it and make it survive, you haven&rsquo;t done a thing.&rdquo;
+        </div>
+      </td>
+
+      <!-- CENTRE COLUMN: main story -->
+      <td class="col-main">
+        <span class="kicker">&#9733; Special Tribute Edition &#9733;</span>
+        <h2 class="section-head" id="about">The Mother of Trees</h2>
+
+        <p class="body-text">
+          <span class="dropcap">S</span>he was born on April 1, 1940, in the village of Ihithe, Nyeri District &mdash; a lush highland region in Kenya where the slopes of Mount Kenya descend into fertile valleys and the soil holds stories older than nations. Wangari Muta Maathai grew up surrounded by rivers, forests, and a mother who taught her to revere the land. It was a lesson she never forgot.
+        </p>
+
+        <p class="body-text">
+          Maathai became the first woman in East and Central Africa to earn a doctoral degree &mdash; a PhD in Biological Sciences from the University of Nairobi in 1971. She rose to Chair the Department of Veterinary Anatomy, shattering every ceiling placed above her not with noise but with scholarship, discipline, and an unshakeable sense of purpose.
+        </p>
+
+        <p class="body-text">
+          In 1977, she founded the <strong>Green Belt Movement</strong>, a grassroots organisation that mobilised rural Kenyan women to plant trees on degraded land. What began as a conservation project became something far larger: a movement for democracy, women&rsquo;s rights, and political freedom. In a country governed by the iron fist of President Daniel arap Moi, planting a tree was an act of defiance.
+        </p>
+
+        <p class="body-text">
+          She was beaten by police. She was dragged from her home and thrown into the street. She was declared &ldquo;a threat to the order and security of the country.&rdquo; She kept planting. When authorities bulldozed saplings, she planted more. When they arrested her, she emerged from prison and held a press conference in the forest. Her opponents could break her bones but they could not break her roots.
+        </p>
+
+        <p class="body-text">
+          In 2002, Kenya&rsquo;s democratic wave swept her into Parliament with 98 per cent of the vote in her constituency. In 2004, the Norwegian Nobel Committee awarded her the Nobel Peace Prize &mdash; the first African woman to receive it &mdash; honouring her &ldquo;contribution to sustainable development, democracy and peace.&rdquo; She accepted the prize barefoot, in the way of her ancestors, and spoke of trees as teachers of resilience.
+        </p>
+
+        <p class="body-text">
+          She died on September 25, 2011, of ovarian cancer, in a Nairobi hospital. She was 71 years old. Behind her she left 51 million trees, a movement spanning 43 countries, four extraordinary books, and a species of acacia named in her honour: <em>Acacia wangari</em>. The seeds she scattered are still germinating.
+        </p>
+      </td>
+
+      <!-- RIGHT COLUMN: facts box -->
+      <td class="col-side">
+        <span class="kicker">Fast Facts</span>
+        <h3 class="col-head">At a Glance</h3>
+        <p class="body-text" style="font-size:15px;">
+          <strong>Born:</strong> April 1, 1940<br>
+          Ihithe, Nyeri, Kenya<br><br>
+          <strong>Died:</strong> September 25, 2011<br>
+          Nairobi, Kenya (age 71)<br><br>
+          <strong>Education:</strong><br>
+          Mount St. Scholastica College (B.Sc.)<br>
+          University of Pittsburgh (M.Sc.)<br>
+          University of Nairobi (Ph.D., 1971)<br><br>
+          <strong>Founded:</strong><br>
+          Green Belt Movement, 1977<br><br>
+          <strong>Trees Planted:</strong><br>
+          51+ million across Africa<br><br>
+          <strong>Nobel Prize:</strong> 2004<br>
+          First African woman laureate<br><br>
+          <strong>Parliament:</strong> 2002&ndash;2007<br>
+          Tetu Constituency (98% vote)<br><br>
+          <strong>Named After Her:</strong><br>
+          <em>Acacia wangari</em> (species)<br>
+          <em>Wangari Maathai Institute</em>, Nairobi
+        </p>
+
+        <hr class="gold-rule">
+
+        <span class="kicker">Her Books</span>
+        <h3 class="col-head">Written Works</h3>
+        <p class="body-text" style="font-size:15px;">
+          &bull; <em>The Green Belt Movement</em> (1985)<br><br>
+          &bull; <em>Unbowed: A Memoir</em> (2006)<br><br>
+          &bull; <em>The Challenge for Africa</em> (2009)<br><br>
+          &bull; <em>Replenishing the Earth</em> (2010)
+        </p>
+      </td>
+
+    </tr>
+  </table>
+</div><!-- /hero-cols -->
